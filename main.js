@@ -35,7 +35,7 @@ const CONFIG = {
   lugar: {
     nombre: "Plaza Hollywood",
     direccion: "Calle Catalina Fernández de Pou 07,<br>Santo Domingo<br><em>Detrás de Downtown Center</em>",
-    mapa: "https://maps.app.goo.gl/mgLiqFTWWsr7SZx89"
+    mapa: "https://maps.app.goo.gl/GvrdptSKq65ocLkJ6?g_st=ic"
   },
 
   // Música de fondo: ID del video de YouTube (lo que va después de "v=" en el enlace)
